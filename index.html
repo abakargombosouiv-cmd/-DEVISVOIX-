@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DevisVoix — Le devis par la voix pour les artisans</title>
+<meta name="description" content="Dictez vos travaux, DevisVoix rédige le devis, calcule les montants et génère un PDF professionnel. Pour plombiers, électriciens, maçons, peintres, carreleurs, mécaniciens…" />
+<meta name="theme-color" content="#0B1B33" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1B33'/%3E%3Crect x='28' y='24' width='7' height='13' rx='3.5' fill='%23F97316'/%3E%3Cpath d='M25 32.5a6.5 6.5 0 0 0 13 0' stroke='%23F97316' stroke-width='2.4' fill='none'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="assets/app.css" />
+</head>
+<body>
+<div class="landing">
+  <section class="hero">
+    <div class="lp-wrap">
+      <div class="lp-nav">
+        <a class="brand" href="index.html" style="padding:0;color:#fff;text-decoration:none">
+          <span id="logo"></span>
+          <div><div class="brand-name" style="font-size:18px">Devis<span>Voix</span></div></div>
+        </a>
+        <div class="links">
+          <a href="#fonctionnement" style="color:#c2cfe2">Fonctionnement</a>
+          <a href="#metiers" style="color:#c2cfe2">Métiers</a>
+          <a href="#tarifs" style="color:#c2cfe2">Tarifs</a>
+        </div>
+        <a class="btn btn-ghost btn-sm" href="connexion.html">Connexion</a>
+        <a class="btn btn-primary btn-sm" href="inscription.html">Créer un compte</a>
+      </div>
+
+      <div class="hero-inner">
+        <div>
+          <span class="badge plain" style="background:rgba(255,255,255,.1);color:#ffd7b3">✨ Devis en 60 secondes</span>
+          <h1 style="margin-top:14px">Parlez.<br />Votre devis <em>est prêt</em>.</h1>
+          <p class="lead">DevisVoix écoute la description de votre chantier, en comprend les prestations et génère un devis professionnel en PDF — calculs exacts, prix que vous avez dictés, aucune invention.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="devis.html?mode=vocal">🎙 Créer un devis vocal</a>
+            <a class="btn btn-ghost" href="#fonctionnement" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.3)">Voir comment ça marche</a>
+          </div>
+          <div class="hero-note">Sans carte bancaire pour l’offre Gratuit · Reconnaissance vocale du navigateur · FCFA, € et $</div>
+          <div class="mt-2"><button class="link-btn" id="btn-demo" style="color:#ffd7b3;font-size:13px">Essayer avec le compte de démonstration →</button></div>
+        </div>
+
+        <div class="hero-card">
+          <div class="mic-visual">
+            <div class="mic-dot">🎙</div>
+            <div class="wave"><i></i><i></i><i></i><i></i><i></i></div>
+            <span style="font-size:12.5px;color:#c2cfe2">« Je rénove une salle de bain de 12 m²… »</span>
+          </div>
+          <div class="quote-line"><span>Remplacer le carrelage — 12 m² × 15 000 FCFA</span><b>180 000 FCFA</b></div>
+          <div class="quote-line"><span>Installer une douche</span><b>à compléter</b></div>
+          <div class="quote-line"><span>Changer le lavabo</span><b>à compléter</b></div>
+          <div class="quote-line"><span>Main-d’œuvre</span><b>80 000 FCFA</b></div>
+          <div class="total"><span>Total HT</span><span>260 000 FCFA</span></div>
+          <div class="alert info" style="margin:14px 0 0;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);color:#dbe4f1">
+            <span>⚠️ Deux prix manquent : DevisVoix vous les demande avant de générer le devis.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="fonctionnement">
+    <div class="lp-wrap">
+      <div class="section-head">
+        <h2>Du chantier au devis signé, en quatre étapes</h2>
+        <p>Un outil pensé pour le terrain : pas de tableur, pas de logiciel compliqué, juste votre voix.</p>
+      </div>
+      <div class="feature-grid cols-4">
+        <div class="feature"><div class="fi" style="font-weight:800">1</div><h3>Parlez</h3><p>Appuyez sur le micro et décrivez les travaux comme à votre client.</p></div>
+        <div class="feature"><div class="fi" style="font-weight:800">2</div><h3>L’IA structure</h3><p>Prestations, matériaux, quantités, prix unitaires et main-d’œuvre sont identifiés.</p></div>
+        <div class="feature"><div class="fi" style="font-weight:800">3</div><h3>Vous vérifiez</h3><p>Chaque ligne est modifiable, les totaux HT/TTC se recalculent instantanément.</p></div>
+        <div class="feature"><div class="fi" style="font-weight:800">4</div><h3>Vous envoyez</h3><p>PDF, impression, e-mail ou partage WhatsApp avec lien sécurisé.</p></div>
+      </div>
+      <div class="feature-grid" style="margin-top:18px">
+        <div class="feature"><div class="fi">🎙</div><h3>Dictez, c’est écrit</h3><p>La dictée est transcrite en direct, en français, par la reconnaissance vocale du navigateur.</p></div>
+        <div class="feature"><div class="fi">🧠</div><h3>Analyse intelligente</h3><p>Prestations, matériaux, quantités et prix sont organisés en lignes de devis.</p></div>
+        <div class="feature"><div class="fi">🔍</div><h3>Aucun prix inventé</h3><p>Si un prix ou une quantité manque, DevisVoix vous pose la question au lieu de deviner.</p></div>
+        <div class="feature"><div class="fi">📄</div><h3>PDF professionnel</h3><p>Logo, totaux HT/TTC, conditions et zone de signature, prêt à envoyer ou à imprimer.</p></div>
+        <div class="feature"><div class="fi">👥</div><h3>Clients centralisés</h3><p>Coordonnées et historique des devis retrouvés en un clic.</p></div>
+        <div class="feature"><div class="fi">📊</div><h3>Pilotage clair</h3><p>Devis envoyés, acceptés, chiffre d’affaires estimé et évolution des revenus.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="metiers">
+    <div class="lp-wrap">
+      <div class="section-head">
+        <h2>Adapté à votre métier</h2>
+        <p>Le vocabulaire technique, les unités (m², ml, point, forfait) et les postes de main-d’œuvre sont reconnus.</p>
+      </div>
+      <div class="metiers">
+        <span class="metier-chip">⚡ Électriciens</span><span class="metier-chip">🔧 Plombiers</span>
+        <span class="metier-chip">🧱 Maçons</span><span class="metier-chip">🎨 Peintres</span>
+        <span class="metier-chip">🪵 Menuisiers</span><span class="metier-chip">🔲 Carreleurs</span>
+        <span class="metier-chip">⚙️ Mécaniciens</span><span class="metier-chip">❄️ Climatisation</span>
+        <span class="metier-chip">🏠 Rénovation</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tarifs">
+    <div class="lp-wrap">
+      <div class="section-head">
+        <h2>Des tarifs simples</h2>
+        <p>Commencez gratuitement. Passez à PRO quand la voix vous fait gagner du temps.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>GRATUIT</h3>
+          <div class="price">0 $ <small>/ pour toujours</small></div>
+          <ul><li>3 devis par mois</li><li>Création manuelle</li><li>Export PDF</li><li>3 fiches clients</li></ul>
+          <a class="btn btn-ghost btn-block" href="inscription.html">Commencer gratuitement</a>
+        </div>
+        <div class="price-card featured">
+          <div class="tag">LE PLUS CHOISI</div>
+          <h3>PRO</h3>
+          <div class="price">5 $ <small>/ par mois</small></div>
+          <ul><li>50 devis par mois</li><li>Création vocale</li><li>Intelligence artificielle</li><li>Export PDF illimité</li><li>Gestion des clients</li></ul>
+          <a class="btn btn-primary btn-block" href="inscription.html">Choisir PRO</a>
+        </div>
+        <div class="price-card">
+          <h3>BUSINESS</h3>
+          <div class="price">12 $ <small>/ par mois</small></div>
+          <ul><li>Devis illimités (usage raisonnable)</li><li>Toutes les fonctionnalités PRO</li><li>Personnalisation avancée</li><li>Plusieurs utilisateurs</li><li>Statistiques avancées</li></ul>
+          <a class="btn btn-ghost btn-block" href="inscription.html">Choisir BUSINESS</a>
+        </div>
+      </div>
+      <p class="center muted tiny mt-3">Paiement réellement intégré à Paddle Billing sur la version serveur (dossier <code>devisvoix/</code>).</p>
+    </div>
+  </section>
+
+  <footer class="lp-footer">
+    <div class="lp-wrap" style="display:flex;gap:18px;flex-wrap:wrap;align-items:center">
+      <div class="row" style="gap:10px"><span id="logo2"></span><span class="brand-name" style="font-size:16px;color:#fff">Devis<span>Voix</span></span></div>
+      <div style="flex:1"></div>
+      <div>© <span id="year"></span> DevisVoix — Le devis par la voix pour les artisans.</div>
+      <a href="connexion.html">Connexion</a>
+      <a href="inscription.html">Inscription</a>
+    </div>
+  </footer>
+</div>
+
+<div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+<div id="modal-root"></div>
+<script src="assets/ui.js"></script>
+<script src="assets/store.js"></script>
+<script>
+  document.getElementById('logo').innerHTML = DV.logoSvg(36);
+  document.getElementById('logo2').innerHTML = DV.logoSvg(30);
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  document.getElementById('btn-demo').addEventListener('click', async function () {
+    const btn = this;
+    btn.disabled = true;
+    btn.textContent = 'Préparation des données…';
+    try {
+      await DVStore.seedDemo();
+      location.href = 'tableau-de-bord.html';
+    } catch (err) {
+      DV.toast(err.message, 'err');
+      btn.disabled = false;
+      btn.textContent = 'Essayer avec le compte de démonstration →';
+    }
+  });
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
